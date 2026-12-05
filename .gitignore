@@ -1,0 +1,3 @@
+*.aix
+node_modules/
+.aiui-evidence/

@@ -1,0 +1,15 @@
+{
+  "agentName": "서울 버스 알람",
+  "agentDesc": "서울 버스 정류소 번호(ARS ID 5자리)로 실시간 도착 정보를 보여 주고, 지정한 노선 버스가 설정한 시간 안으로 다가오면 화면과 음성으로 알려 줍니다. 서울특별시 버스정보시스템 Open API를 사용하며, 알람은 화면이 열려 있는 동안 동작합니다.",
+  "agentPrompt": "정류소 번호와 버스 번호를 말해 주세요. 예: 02145 정류장 472번 오면 알려줘",
+  "agentLogo": "assets/icon.png",
+  "logo": "assets/icon.png",
+  "version": "1.0.0",
+  "engine": ">=0.18.0",
+  "inkVersion": ">=0.18.0",
+  "pages": ["pages/index/index"],
+  "window": {
+    "navigationBarTitleText": "서울 버스 알람",
+    "backgroundColor": "#000000"
+  }
+}
