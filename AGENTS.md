@@ -1,4 +1,4 @@
-# Agent: 서울 버스 알람
+# Agent: Seoul Bus Alarm
 
 - **Version**: 1.0.0
 - **Description**: 서울 버스 정류소 고유번호(ARS ID)로 실시간 도착 정보를 보여 주고, 지정한 노선 버스가 설정 시간 안으로 다가오면 화면과 음성으로 알려 준다.
